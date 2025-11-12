@@ -1,0 +1,223 @@
+/* ---------- Base Styles ---------- */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  background-color: #333;
+  padding: 1em;
+  display: flex;
+  justify-content: space-between;
+  color: #fff;
+}
+
+.nav-links a {
+  color: #fff;
+  margin-left: 1em;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Form Container ---------- */
+.form-container {
+  max-width: 400px;
+  margin: 3em auto;
+  background-color: white;
+  padding: 2em;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+  text-align: center;
+}
+
+.form-container form {
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+/* ---------- Input Fields ---------- */
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 0.6em;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* ---------- Buttons ---------- */
+.btn-accept,
+.btn-reject,
+button {
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+button {
+  width: 100%;
+  background-color: #5a67d8;
+  color: white;
+}
+
+button:hover {
+  background-color: #434190;
+}
+
+.btn-accept {
+  background-color: #38a169;
+  color: white;
+}
+
+.btn-accept:hover {
+  background-color: #2f855a;
+}
+
+.btn-reject {
+  background-color: #e53e3e;
+  color: white;
+}
+
+.btn-reject:hover {
+  background-color: #c53030;
+}
+
+/* ---------- Friend Request Rows ---------- */
+.request-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1em;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fdfdfd;
+  flex-wrap: wrap;
+}
+
+.request-row span {
+  font-weight: 500;
+  font-size: 16px;
+  flex: 1;
+  margin-bottom: 0.5em;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+}
+
+/* ---------- Messages ---------- */
+.message {
+  max-width: 400px;
+  margin: 1em auto;
+  padding: 1em;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.message.success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.message.error {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* ---------- Welcome Box ---------- */
+.welcome-box {
+  text-align: center;
+  margin-top: 5em;
+}
+
+/* ---------- Action Link ---------- */
+.action-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #48bb78;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.action-link:hover {
+  background-color: #38a169;
+}
+
+/* ---------- Dashboard Page ---------- */
+.dashboard-container {
+  max-width: 600px;
+  margin: 4em auto;
+  padding: 2em;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.dashboard-container h2 {
+  margin-bottom: 2em;
+  color: #333;
+}
+
+.dashboard-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.dashboard-card {
+  display: block;
+  background-color: #5a67d8;
+  color: white;
+  padding: 1em;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.dashboard-card:hover {
+  background-color: #434190;
+}
+.you {
+  background-color: #d4edda;
+  padding: 5px;
+  margin: 5px 0;
+  border-radius: 5px;
+}
+.friend {
+  background-color: #f8d7da;
+  padding: 5px;
+  margin: 5px 0;
+  border-radius: 5px;
+}
+textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  resize: vertical;
+}
+
